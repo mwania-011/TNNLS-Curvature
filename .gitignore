@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+
+*.pt
+*.pth
+*.bin
+*.onnx
+
+experiments/
+results/
+outputs/
+
+*.png
+*.pdf
+*.jpg
